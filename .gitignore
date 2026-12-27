@@ -29,5 +29,6 @@ compile_commands.json
 .DS_Store
 
 # IDE settings
-.vscode/
 .idea/
+config.bat
+node_modules
