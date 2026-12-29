@@ -31,3 +31,6 @@ compile_commands.json
 # IDE settings
 .vscode/
 .idea/
+
+contacts.txt
+
